@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+.env
+.venv
+
+# ChromaDB 向量数据库（自动生成）
+backend/chroma_db/
+
+# IDE 配置
+.idea/
+*.iml
+.vscode/
+
+# 评估报告（自动生成）
+backend/eval_report.json
+
+# UniApp 构建产物
+uniapp/unpackage/
+dist/
+build/
+
+# 操作系统
+.DS_Store
+Thumbs.db

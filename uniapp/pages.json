@@ -1,0 +1,48 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "重庆文旅助手",
+        "navigationBarBackgroundColor": "#fafaf8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#f7f6f3"
+      }
+    },
+    {
+      "path": "pages/about/about",
+      "style": {
+        "navigationBarTitleText": "关于",
+        "navigationBarBackgroundColor": "#fafaf8",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#f7f6f3"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "重庆文旅助手",
+    "navigationBarBackgroundColor": "#fafaf8",
+    "backgroundColor": "#f7f6f3"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#7a9a8a",
+    "backgroundColor": "#fafaf8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "对话",
+        "iconPath": "static/images/chat.png",
+        "selectedIconPath": "static/images/chat-active.png"
+      },
+      {
+        "pagePath": "pages/about/about",
+        "text": "关于",
+        "iconPath": "static/images/about.png",
+        "selectedIconPath": "static/images/about-active.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "chongqing-wenlv-assistant",
+  "version": "1.0.0",
+  "description": "基于 RAG 与 Multi-Agent 的重庆文旅智能问答系统",
+  "main": "main.js",
+  "dependencies": {},
+  "devDependencies": {}
+}
